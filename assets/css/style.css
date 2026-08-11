@@ -75,8 +75,10 @@ h1, h2, h3, h4, h5 { font-family: var(--font-head); line-height: 1.05; font-weig
   position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.96);
   backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
 }
-.site-nav .container { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-.site-nav .logo img { height: 34px; width: auto; }
+.site-nav .container { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+/* Nav uses the dark lockup (Starship_NOTAGLINE) — the wordmark PNG is pure
+   white and would be invisible against the white nav bar. */
+.site-nav .logo img { height: 48px; width: auto; }
 .nav-links { display: none; gap: var(--space-4); align-items: center; list-style: none; }
 @media (min-width: 900px) { .nav-links { display: flex; } }
 .nav-links a {
@@ -346,7 +348,8 @@ form textarea { min-height: 130px; resize: vertical; }
 .site-footer li { margin-bottom: 9px; }
 .site-footer a { color: rgba(255,255,255,0.72); }
 .site-footer a:hover { color: var(--red); }
-.site-footer img.footer-logo { height: 40px; width: auto; filter: invert(1) brightness(2); margin-bottom: var(--space-2); }
+/* Footer uses the white wordmark as-is on the dark background — no filter needed. */
+.site-footer img.footer-logo { height: 30px; width: auto; margin-bottom: var(--space-2); }
 .social-row { display: flex; gap: var(--space-2); margin-top: var(--space-2); }
 .social-row a {
   width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,0.25);
