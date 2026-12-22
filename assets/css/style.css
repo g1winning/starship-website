@@ -463,3 +463,22 @@ form textarea { min-height: 130px; resize: vertical; }
 .logo-wall img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .print-ad { max-width: 520px; border: 1px solid var(--line); }
 .work-filters-link { font-family: var(--font-head); font-weight: 700; font-size: 0.85rem; color: var(--red); align-self: center; margin-left: var(--space-2); }
+
+/* ==========================================================================
+   CASE STUDIES — /portfolio/<client>/  (static, no motion, per change #2)
+   ========================================================================== */
+.booking-live { border-style: solid; border-color: var(--ink); }
+.booking-live .btn { margin: 4px; }
+.case-study .case-body { max-width: 72ch; }
+.case-study .case-body h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: var(--space-5) 0 var(--space-2); }
+.case-study .case-body > h2:first-child { margin-top: 0; }
+.case-study .case-body p { margin-bottom: var(--space-2); font-size: 1.05rem; color: var(--ink-soft); }
+.case-skills { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-1); margin: 0 0 var(--space-3); padding: 0; }
+.case-skills li { border: 2px solid var(--ink); padding: 6px 12px; font-family: var(--font-head); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; margin: 0; }
+.case-figs { display: grid; gap: var(--space-2); margin: var(--space-4) 0; grid-template-columns: 1fr; }
+.case-figs img { width: 100%; height: auto; background: var(--paper-alt); }
+.case-figs-1 { max-width: 980px; }
+@media (min-width: 760px) { .case-figs-2 { grid-template-columns: 1fr 1fr; align-items: start; } }
+.case-video { position: relative; aspect-ratio: 16 / 9; max-width: 980px; margin: var(--space-4) 0; background: var(--ink); }
+.case-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.case-nav { display: flex; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; border-top: 2px solid var(--ink); margin-top: var(--space-6); padding-top: var(--space-3); font-family: var(--font-head); font-weight: 700; }
