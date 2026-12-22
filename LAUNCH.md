@@ -29,12 +29,10 @@ Live address after launch: https://www.starship.com.au/
    - apex `starship.com.au`  A  `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - Leave all MX and TXT (email) records untouched.
 5. In the GitHub repo: Settings → Pages → confirm custom domain `www.starship.com.au`, wait for the certificate, tick "Enforce HTTPS".
-6. Submit the contact form once from the live domain and click the FormSubmit activation email sent to info@starship.com.au.
+6. Submit the contact form once from the live domain and click the FormSubmit activation email sent to captainofstarship@gmail.com.
 7. In Google Search Console submit https://www.starship.com.au/sitemap.xml. The old site verified by meta tag; re-verify by DNS record.
 
 ## Still open
 
-- Google Calendar appointment URL (contact page shows call / enquiry buttons until supplied; the swap is marked in `contact.html`).
-- The old site has about 1,930 blog posts (`/we-love/…`, `/our-articles/…`). They are not migrated. `/we-love/` and `/our-articles/` index addresses redirect; individual posts will show the 404 page.
 - 13 scan-only articles, "Never Meet the Brief" chapters, Geoffrey's approval of dated-reference edits, sub-headings and dates (see `CHANGES-DEC-2026.md`).
 - Work-card one-liners were corrected against the case studies on 22 Dec 2026 and need a read by Geoffrey.
