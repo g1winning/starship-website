@@ -13,6 +13,7 @@ Static rebuild of starship.com.au. Plain HTML, CSS and vanilla JS. No build step
 | `team.html` | `/team/` |
 | `services.html` | `/services/` |
 | `contact.html` | `/contact/` |
+| `articles.html` + `articles/` | new — see `CHANGES-DEC-2026.md` |
 
 ## Run it locally
 
