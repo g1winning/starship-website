@@ -1,4 +1,4 @@
-# Review build. Not the live Starship site.
-# The real site is https://www.starship.com.au/
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://www.starship.com.au/sitemap.xml
