@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- REVIEW BUILD — not indexed. Remove this line at real go-live. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Google Chrome, HTTPS, and the HTTP Purge | Starship</title>
+<meta name="description" content="Are you browsing a website on Chrome? Head to your website and check out the address bar. If you’re a business, ideally your IT people have already…">
+<link rel="canonical" href="https://www.starship.com.au/our-articles/google-chrome-https-and-the-http-purge/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Starship">
+<meta property="og:title" content="Google Chrome, HTTPS, and the HTTP Purge | Starship">
+<meta property="og:description" content="Are you browsing a website on Chrome? Head to your website and check out the address bar. If you’re a business, ideally your IT people have already…">
+<meta property="og:url" content="https://www.starship.com.au/our-articles/google-chrome-https-and-the-http-purge/">
+<meta property="og:image" content="https://www.starship.com.au/assets/img/brand/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/img/brand/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#e11e26">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Google Chrome, HTTPS, and the HTTP Purge", "datePublished": "2019-02-05T12:14:39", "url": "https://www.starship.com.au/our-articles/google-chrome-https-and-the-http-purge/", "image": "https://www.starship.com.au/assets/img/brand/og-default.jpg", "author": {"@type": "Organization", "name": "Starship", "url": "https://www.starship.com.au/"}, "publisher": {"@type": "Organization", "name": "Starship", "url": "https://www.starship.com.au/", "logo": {"@type": "ImageObject", "url": "https://www.starship.com.au/assets/img/brand/starship-logo.png"}}, "mainEntityOfPage": "https://www.starship.com.au/our-articles/google-chrome-https-and-the-http-purge/"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>Independent since 1991</span>
+    <a href="tel:0400284411">0400 284 411</a>
+  </div>
+</div>
+
+<header class="site-nav">
+  <div class="container">
+    <a class="logo" href="../../index.html"><img src="../../assets/img/brand/starship-logo.png" alt="Starship" width="400" height="354"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../our-work.html">Work</a></li>
+        <li><a href="../../team.html">Us</a></li>
+        <li><a href="../../services.html">Services</a></li>
+        <li><a href="../../articles.html">Articles</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="../../contact.html#book">Book a free 20 min</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../our-work.html">Work</a></li>
+    <li><a href="../../team.html">Us</a></li>
+    <li><a href="../../services.html">Services</a></li>
+    <li><a href="../../articles.html">Articles</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+    <li><a href="../../contact.html#book">Book a free 20 minute session</a></li>
+  </ul>
+</div>
+
+<main id="main">
+  <section class="page-head article-head">
+    <div class="container">
+      <p class="eyebrow"><a href="../../blog/">Blog</a> / <a href="../">Our articles</a></p>
+      <h1>Google Chrome, HTTPS, and the HTTP Purge</h1>
+      <p class="article-by">5 February 2019</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <article class="article-body blog-body">
+<p>Are you browsing a website on Chrome? Head to your website and check out the address bar. If you’re a business, ideally your IT people have already switched over your site from HTTP to HTTPS, given you the nice green lock icon and a ‘Secure’ statement. If they haven’t, or if you have no IT people, chances are your website either has a “!” mark or it’s already been marked “Not Secure”. Once Chrome version 68 comes online, all non-HTTPS sites will be marked “Not Secure”. <a href="https://www.theregister.co.uk/2018/02/07/beware_the_coming_chrome_certificate_apocalypse/" rel="noopener">The Register</a> has already called it the “looming Google Chrome HTTPS certificate apocalypse”:</p>
+<blockquote><p>Tens of thousands of websites are going to find themselves labeled as unsafe unless they switch out their HTTPS certificate in the next two months.</p>
+<p>Thanks to a decision by Google to stop trusting Symantec-issued SSL/TLS certs, Chrome browser users visiting websites using a certificate from the security biz issued before June 1, 2016 or after December 1, 2017 may be warned that their connection is not private and someone may be trying to steal their information. They will have to click past the warning to get to the website.</p></blockquote>
+<p>But wait, you might say. I don’t use Syman-whatsits. I don’t even use Chrome, I’m a diehard Mozilla/Internet Explorer/Safari user. If you’re using Firefox/Mozilla, good for you, it’s apparently faster and more secure than Chrome, but its low integration with Tweetdeck tanked it for us. Like Google, Mozilla has already been pushing people towards HTTPS for a while: all new Firefox features in 2018 will only work with HTTPS. If you’re using IE or Safari… eh… sure… but HTTPS websites are also visibly marked secure on those address bars. Inaction will still hurt your website even if you can’t see its immediate effect. It will affect your SEO (Search Engine Optimisation) — you will rank lower on search engines and receive fewer visitors to your website.</p>
+<h3>Hang On, Slow Down, What Even Is All This?</h3>
+<p>HTTP stands for Hyper Text Transfer Protocol, and the ‘S’ at the end of HTTPS just stands for Secure. It means all communications between the site and the browser are encrypted, protecting sensitive data such as online banking and forms. Initiating a HTTPS connection to the website gets the website to send you its SSL certificate, a public key that allows you to begin a secure session with the website. Think of it as heading into a bank to talk to a banker. Instead of talking to the banker out in the lobby of the bank, you get a key for a secure meeting room where you can talk about your financial matters/health issues/your dog in relative security.</p>
+<p>Benefits of having HTTPS certification include:</p>
+<ul>
+<li>Customer info is encrypted and can’t be intercepted (between the browser and the website).</li>
+<li>Visitors can see that you’re a registered business and own the domain.</li>
+<li>Visitors are more likely to feel that you’re a trustworthy business.</li>
+<li>It’s good for the health of the internet in general.</li>
+</ul>
+<p>Visiting only HTTPS websites does NOT mean that people can’t get scammed online:</p>
+<ul>
+<li>Yes, nefarious websites can also acquire a HTTPS certificate. In the words of the <a href="https://blog.mozilla.org/internetcitizen/2017/04/21/https-protect/" rel="noopener">Mozilla blog</a>, the job of HTTPS is to provide you with a secure line. It doesn’t ensure that you’re not talking to crooks with the line. As a business, this means having to be actively conscious of the possibility that people might be using phishing to mimic your site to trick your customers.</li>
+<li>HTTPS certification helps prevent people from seeing what info you submit to a website. There are other ways that attackers can use to gain private information: keyloggers, for example, are malicious software that log every key that you make on a keyboard, then email that information to a hacker. And of course, hackers routinely hack customer databases such as Sony’s and Adobe’s to acquire data like passwords and credit card details.</li>
+</ul>
+<h3>So What’s Happening?</h3>
+<p>Many sites have been migrating to HTTPS over time. Chrome’s deadline came about because they think that by July, a sufficient majority of websites would have moved over, enough that they can brand all remaining HTTP sites.</p>
+<p>Google and Mozilla have already been trying to nudge people from unencrypted sites for years. Remember clicking through to a site and then running head-first into a “You’re About to Enter a Not Secure Website Error Error Are You Seriously Going to Do This” kind of page? Scary, right? I’ve left sites before instead of heading through. That happened because of the stoush between Google and Symantec (check out the Register’s article above if you’re curious) which resulted in Symantec selling off their SSL certificate business.</p>
+<h3>Let’s Encrypt and Other Solutions</h3>
+<p>Your hosting provider might already have an inbuilt solution on hand — contact them if you have any questions. If they don’t, you’d have to get a SSL certificate from an authority. You can get ones for free from <a href="https://letsencrypt.org/getting-started/" rel="noopener">Let’s Encrypt</a>. There are instructions for installation in that link, as well as a list of hosting providers which are Let’s Encrypt compatible. For those that aren’t, you could either choose to live with HTTP or try to do it manually. Need to know more? We’re happy to <a href="../../contact/">chat</a>.</p>
+      </article>
+      <nav class="case-nav" aria-label="More posts"><a href="../new-year-new-years/">← New Year, New Year&#x27;s</a><a href="../">All “Our articles”</a><a href="../remix-advertising/">Remix Culture and Advertising →</a></nav>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="../../assets/img/brand/starship-wordmark.png" alt="Starship" width="200" height="29">
+        <p>Branding, advertising and marketing. Melbourne, Australia. Breaking industry categories since 1991.</p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/the-starship" aria-label="Starship on LinkedIn" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21h-4V9z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/pages/The-Starship/157334001953" aria-label="Starship on Facebook" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V5.5h-3c-2.2 0-4 1.8-4 4V12H7.5v3.5H10V22h3.5v-6.5H16l.5-3.5H13.5V9.8c0-.5.4-.8.9-.8z"/></svg>
+          </a>
+          <a href="https://instagram.com/starshipadvertising" aria-label="Starship on Instagram" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.55.21.95.47 1.36.88.41.41.67.81.88 1.36.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.21.55-.47.95-.88 1.36-.41.41-.81.67-1.36.88-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42a3.7 3.7 0 0 1-1.36-.88 3.7 3.7 0 0 1-.88-1.36c-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.21-.55.47-.95.88-1.36.41-.41.81-.67 1.36-.88.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.8a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm0 9.9a3.9 3.9 0 1 1 0-7.8 3.9 3.9 0 0 1 0 7.8zm6.2-10.1a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../our-work.html">Work</a></li>
+          <li><a href="../../team.html">Us</a></li>
+          <li><a href="../../services.html">Services</a></li>
+          <li><a href="../../articles.html">Articles</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:0400284411">0400 284 411</a></li>
+          <li><a href="mailto:info@starship.com.au">info@starship.com.au</a></li>
+          <li><a href="../../contact.html#book">Book a free 20 minute session</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; <span id="year">2026</span> Starship. All rights reserved.</span>
+      <span>Melbourne, Australia</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

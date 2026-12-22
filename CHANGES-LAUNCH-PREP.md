@@ -20,3 +20,11 @@
 
 ## Not changed
 - Article text. No edits of any kind.
+
+## Added later on 22 Dec 2026
+- Blog: all 1,926 WordPress posts migrated as static pages at their original addresses (`/we-love/<post>/`,
+  `/our-articles/<post>/` and 12 smaller categories), with 882 images, YouTube and Vimeo films.
+  `/blog/` is the hub; each category has an index with a dropdown per year. "Blog" is in every footer and on the Articles page.
+- Booking is by email: "Email to book" opens a pre-filled email to captainofstarship@gmail.com; Geoffrey replies with a meeting invite.
+- The enquiry form now sends to captainofstarship@gmail.com (was info@starship.com.au). The published contact address is still info@starship.com.au.
+- Sitemap now lists 2,041 addresses.

@@ -108,7 +108,7 @@
       status.className = 'form-status';
       status.textContent = '';
 
-      fetch('https://formsubmit.co/ajax/info@starship.com.au', {
+      fetch('https://formsubmit.co/ajax/captainofstarship@gmail.com', {
         method: 'POST',
         body: data,
         headers: { Accept: 'application/json' }
